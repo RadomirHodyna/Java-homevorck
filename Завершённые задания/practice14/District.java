@@ -1,0 +1,1 @@
+public enum District { VINEWOOD, DOWNTOWN, DEL_PERRO, GROVE_STREET }
